@@ -1,3 +1,2 @@
-echo "Hello from Jenkins"
-date
-whoami
+echo "Hello Naveen DevOps"
+uptime
